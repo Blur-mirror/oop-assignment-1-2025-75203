@@ -13,7 +13,7 @@ namespace RentalCar.Demo
             Console.WriteLine();
 
             // Create a new car
-            var car1 = new global::RentalCar.Core.Models.RentalCar(
+            var car1 = new global::RentalCar.Core.Models.RentalCar( //unsure why it doesn't recognize the namespace without the global:: prefix. I can't figure it out.
                 manufacturer: "BMW",
                 model: "Series 5",
                 bodyType: "Premium",

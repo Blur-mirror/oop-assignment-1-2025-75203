@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RentalCar.Demo/1.0.0": {
+        "dependencies": {
+          "RentalCar.Core": "1.0.0"
+        },
+        "runtime": {
+          "RentalCar.Demo.dll": {}
+        }
+      },
+      "RentalCar.Core/1.0.0": {
+        "runtime": {
+          "RentalCar.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RentalCar.Demo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RentalCar.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
