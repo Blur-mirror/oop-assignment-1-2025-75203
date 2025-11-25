@@ -12,6 +12,18 @@ namespace RentalCar.Demo
             Console.WriteLine("╚═══════════════════════════════════════╝");
             Console.WriteLine();
 
+            //run the rentalDriver demo
+            var rentalDriver = new RentalCarDriver();
+            rentalDriver.RunDemo();
+            Console.WriteLine();
+            Console.WriteLine("╔═══════════════════════════════════════╗");
+            Console.WriteLine("║            END OF DRIVER DEMO         ║");
+            Console.WriteLine("╚═══════════════════════════════════════╝");
+            Console.WriteLine();
+
+            //the below is additional demo where I add everything manually in program.cs instead of using the driver.
+
+
             // Create a new car
             var car1 = new global::RentalCar.Core.Models.RentalCar( //unsure why it doesn't recognize the namespace without the global:: prefix. I can't figure it out.
                 manufacturer: "BMW",
