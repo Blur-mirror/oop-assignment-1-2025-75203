@@ -1,0 +1,12 @@
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/bin/Debug/net8.0/RentalCar.Core.deps.json
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/bin/Debug/net8.0/RentalCar.Core.dll
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/bin/Debug/net8.0/RentalCar.Core.pdb
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.AssemblyInfoInputs.cache
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.AssemblyInfo.cs
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.csproj.CoreCompileInputs.cache
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.sourcelink.json
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.dll
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/refint/RentalCar.Core.dll
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/RentalCar.Core.pdb
+/home/velvet_logic/Desktop/Coding/C#/oop-assignment-1-2025-75203/RentalCar.Core/obj/Debug/net8.0/ref/RentalCar.Core.dll

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RentalCar.Demo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+542e203b257a028c20927e75052b113fcdcdc36c")]
 [assembly: System.Reflection.AssemblyProductAttribute("RentalCar.Demo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RentalCar.Demo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

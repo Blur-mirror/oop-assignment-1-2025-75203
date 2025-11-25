@@ -1,5 +1,6 @@
 ﻿using RentalCar.Core.Models;
 
+
 namespace RentalCar.Demo
 {
     class Program
@@ -12,19 +13,21 @@ namespace RentalCar.Demo
             Console.WriteLine();
 
             // Create a new car
-            var car1 = new RentalCar(
+            var car1 = new global::RentalCar.Core.Models.RentalCar(
                 manufacturer: "BMW",
                 model: "Series 5",
-                bodyType: "Economy",
+                bodyType: "Premium",
+                registrationNumber: "252D53245",
                 assetTag: "CAR001",
                 price: 350.00,
                 borrowed: false
             );
 
-            var car2 = new RentalCar(
+            var car2 = new global::RentalCar.Core.Models.RentalCar(
               manufacturer: "Skoda",
               model: "FABIA",
               bodyType: "Economy",
+              registrationNumber: "212D3334",
               assetTag: "CAR001",
               price: 100.00,
               borrowed: false
@@ -56,7 +59,7 @@ namespace RentalCar.Demo
 
             // Return car 1
             Console.WriteLine("➤ Returning BMW 5 Series...");
-            car1.ReturnRentalCar();
+            car1.returnCar();
             Console.WriteLine();
 
             // Display final state

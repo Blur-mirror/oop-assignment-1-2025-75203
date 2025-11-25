@@ -44,6 +44,7 @@ namespace RentalCar.Core.Models
             Manufacturer = manufacturer;
             Model = model;
             BodyType = bodyType;
+            RegistrationNumber = registrationNumber;
             Price = price;
             Borrowed = borrowed;
 
@@ -56,7 +57,7 @@ namespace RentalCar.Core.Models
         }
 
         //returns the car rented
-        public void returnRentalCar()
+        public void returnCar()
         {
             base.returnRentalCar();
         }
