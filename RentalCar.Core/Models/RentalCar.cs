@@ -84,10 +84,10 @@ namespace RentalCar.Core.Models
             Console.WriteLine($"Manufacturer:       {Manufacturer}");
             Console.WriteLine($"Model:              {Model}");
             Console.WriteLine($"BodyType:           {BodyType}");
-            Console.WriteLine($"Registration Number: {RegistrationNumber}");
+            Console.WriteLine($"REG:                {RegistrationNumber}");
             Console.WriteLine($"Asset Tag:          {AssetTag}");
             Console.WriteLine($"Price:              ${Price:F2}");
-            Console.WriteLine($"Borrowed:       {(Borrowed ? "Yes" : "No")}");
+            Console.WriteLine($"Borrowed:             {(Borrowed ? "Yes" : "No")}");
             Console.WriteLine();
         }
     }

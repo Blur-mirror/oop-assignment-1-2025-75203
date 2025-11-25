@@ -7,12 +7,13 @@ namespace RentalCar.Tests
     public class RentalCarTests
     {
         // Helper method to create a valid Rental Car
-        private RentalCar CreateValidRentalCar()
+        private global::RentalCar.Core.Models.RentalCar CreateValidRentalCar()
         {
-            return new RentalCar(
+            return new global::RentalCar.Core.Models.RentalCar(
                 manufacturer: "BMW",
                 model: "Series 5",
                 bodyType: "Premium",
+                registrationNumber: "Registration",
                 assetTag: "CAR001",
                 price: 350.00,
                 borrowed: false
@@ -28,7 +29,7 @@ namespace RentalCar.Tests
             // Assert
             Assert.Equal("BMW", car.Manufacturer);
             Assert.Equal("Series 5", car.Model);
-            Assert.Equal("Economy", car.BodyType);
+            Assert.Equal("Premium", car.BodyType);
             Assert.Equal("Registration", car.RegistrationNumber);
             Assert.Equal("CAR001", car.AssetTag);
             Assert.Equal(350.00, car.Price);
@@ -44,18 +45,18 @@ namespace RentalCar.Tests
         {
             // Act & Assert
             Assert.Throws<ArgumentException>(() =>
-                new RentalCar(manufacturer, model, bodyType, registrationNumber, assetTag, price, false));
+                new global::RentalCar.Core.Models.RentalCar(manufacturer, model, bodyType, registrationNumber, assetTag, price, false));
         }
 
         [Theory]
         [InlineData(" Skoda", "", "Economy", "212D3334", "CAR002", 100.00)]
         [InlineData(" Skoda", null, "Economy", "212D3334", "CAR002", 100.00)]
         public void Constructor_WithInvalidModel_ThrowsArgumentException(
-            string brand, string model, string bodyType, string registrationNumber, string assetTag, double price)
+            string manufacturer, string model, string bodyType, string registrationNumber, string assetTag, double price)
         {
             // Act & Assert
             Assert.Throws<ArgumentException>(() =>
-                new RentalCar(manufacturer, model, bodyType, registrationNumber, assetTag, price, false));
+                new global::RentalCar.Core.Models.RentalCar(manufacturer, model, bodyType, registrationNumber, assetTag, price, false));
         }
 
         [Theory]
@@ -66,7 +67,20 @@ namespace RentalCar.Tests
         {
             // Act & Assert
             Assert.Throws<ArgumentException>(() =>
-                new RentalCar("BMW", "Series 5", "Premium", "252D53245", "CAR001", price, false));
+                new global::RentalCar.Core.Models.RentalCar("BMW", "Series 5", "Premium", "252D53245", "CAR001", price, false));
+        }
+
+        [Fact]
+        public void Borrow_WhenAvailable_SetsBorrowToTrue()
+        {
+            // Arrange
+            var car = CreateValidRentalCar();
+
+            // Act
+            car.Borrow();
+
+            // Assert
+            Assert.True(car.CheckBorrowed());
         }
 
 
